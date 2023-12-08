@@ -2,7 +2,15 @@ Welcome to the wish wiki!
 
 Here are the docs ...
 
-### Limitations
+## Limitations
+
+### Headers
+
+Currently, I don't see any way to support multiple headers, since `shell2http` excepts two empty new lines to terminate the headers from the body/response which prevents from providing a function to add an arbitrary number of headers because it won't know when no more header comes.
+
+Unless you print your headers yourself and make sure that no body is written until your own last two empty lines.
+
+The only built-in header that is set here, is within the `Session` function to set the `set-cookie` response header to let browser set the cookie.
 
 ## Setup new Project
 
