@@ -18,6 +18,8 @@
 
 # Views / Rendering / Templating
 
+## `Render`
+
 ## `View`
 
 ## `Page`
