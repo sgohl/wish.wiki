@@ -1,23 +1,5 @@
 Welcome to the wish wiki!
 
-Here are the docs ...
-
-## Limitations
-
-### Headers
-
-Currently, I don't see any way to support multiple headers, since `shell2http` excepts two empty new lines to terminate the headers from the body/response which prevents from providing a function to add an arbitrary number of headers because it won't know when no more header comes.
-
-Unless you print your headers yourself and make sure that no body is written until your own last two empty lines.
-
-The only built-in header that is set here, is within the `Session` function to set the `set-cookie` response header to let browser set the cookie.
-
-### Namespaces
-
-Of course, Bash does not provide namespaces by itself. There was a discussion about prefixing the app's functions with a name and some separator, but I like the simplicity of the current naming convention.
-However, nobody stops you from using a prefix in your app in case you might plan to have duplicate names that already exist.
-
-
 ## Setup new Project
 
 1. Create empty project folder and fetch minimal/bare app skeleton
@@ -48,3 +30,21 @@ services:
     #env_file:
       #- .env
 ```
+
+
+## Limitations
+
+### Headers
+
+Currently, I don't see any way to support multiple headers, since `shell2http` excepts two empty new lines to terminate the headers from the body/response which prevents from providing a function to add an arbitrary number of headers because it won't know when no more header comes.
+
+Unless you print your headers yourself and make sure that no body is written until your own last two empty lines.
+
+The only built-in header that is set here, is within the `Session` function to set the `set-cookie` response header to let browser set the cookie.
+
+### Namespaces
+
+Of course, Bash does not provide namespaces by itself. There was a discussion about prefixing the app's functions with a name and some separator, but I like the simplicity of the current naming convention.
+However, nobody stops you from using a prefix in your app in case you might plan to have duplicate names that already exist.
+
+
