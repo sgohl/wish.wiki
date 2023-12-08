@@ -47,3 +47,7 @@ Of course, Bash does not provide namespaces by itself. There was a discussion ab
 However, nobody stops you from using a prefix in your app in case you might plan to have duplicate names that already exist.
 
 
+
+# TLDR; How it works
+
+...
