@@ -1,4 +1,3 @@
-Welcome to the wish wiki!
 
 ## Setup new Project
 
