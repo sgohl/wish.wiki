@@ -7,7 +7,7 @@ docker run --rm -v ${PWD}:/app ghcr.io/sgohl/wish:main bash -c 'cp -Rfv /www/app
 ```
 
 2. Use this example `compose.yml` to begin
-```
+```yml
 version: '2.4'
 
 x-image: &IMAGE "ghcr.io/sgohl/wish:main"
