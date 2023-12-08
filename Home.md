@@ -12,6 +12,12 @@ Unless you print your headers yourself and make sure that no body is written unt
 
 The only built-in header that is set here, is within the `Session` function to set the `set-cookie` response header to let browser set the cookie.
 
+### Namespaces
+
+Of course, Bash does not provide namespaces by itself. There was a discussion about prefixing the app's functions with a name and some separator, but I like the simplicity of the current naming convention.
+However, nobody stops you from using a prefix in your app in case you might plan to have duplicate names that already exist.
+
+
 ## Setup new Project
 
 1. Create empty project folder and fetch minimal/bare app skeleton
