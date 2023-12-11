@@ -1,7 +1,9 @@
 
 # Setup new Project
 
-1. Create empty project folder and fetch minimal/bare app skeleton
+0. Create empty project folder
+
+1. fetch minimal/bare app skeleton
 ```sh
 docker run --rm -v ${PWD}:/app ghcr.io/sgohl/wish:main bash -c 'cp -Rfv /www/app /app ; chmod -R 777 /app'
 ```
@@ -35,11 +37,11 @@ services:
 
 ## Headers
 
-Currently, I don't see a nice and clean way to support multiple headers, since HTTP excepts two empty new lines to terminate the headers from the body/response which prevents from providing a function to add an arbitrary number of headers because it won't know when no more header comes.
+Currently, I don't see a nice and clean way to support multiple response headers (per page request), since HTTP excepts two empty new lines to terminate the headers from the body/response which prevents from providing a function to add an arbitrary number of headers because it won't know when no more headers come.
 
-Unless you print your headers yourself and make sure that no body is written until your own last two empty lines.
+You may print your headers yourself and make sure that no body is written before your own two empty lines.
 
-The only built-in header that is set here, is within the `Session` function to set the `set-cookie` response header to let browser set the cookie.
+The only header that is set here is `set-cookie` within the `Session` function to let browser set the cookie after Login.
 
 ## Namespaces
 
