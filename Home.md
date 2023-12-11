@@ -1,9 +1,7 @@
 
 # Setup new Project
 
-0. Create empty project folder
-
-1. fetch minimal/bare app skeleton
+1. Create empty project folder; then fetch minimal/bare app skeleton
 ```sh
 docker run --rm -v ${PWD}:/app ghcr.io/sgohl/wish:main bash -c 'cp -Rfv /www/app /app ; chmod -R 777 /app'
 ```
