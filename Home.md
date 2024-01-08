@@ -39,7 +39,7 @@ docker compose up -d
 
 The `plug` folder in your app provides a way to outsource sub-apps to a limited extent.
 
-Currently, the following resources are provided:
+Currently, the following resources are handled:
 
 - pages
 - fragments
@@ -47,7 +47,7 @@ Currently, the following resources are provided:
 - static
 - bin
 
-For views, there was an ambiguity problem I couldn't solve so I decided to not support views directly, but if you really want to use a plug view, you can create a main view and use the `Render` function to yield the plug view or use the routes to call the View.
+For views, there was an ambiguity problem I couldn't solve so I decided to not support views directly, but if you really want to use a plug view, you can create a main view and use the `Render` function to yield the plug view or use the routes (`app/index.sh`) to `Render` the file.
 
 # Limitations
 
