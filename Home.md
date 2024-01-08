@@ -30,6 +30,23 @@ services:
       #- .env
 ```
 
+3. start container
+```
+docker compose up -d
+```
+
+# Plugins
+
+The `plug` folder in your app provides a way to outsource sub-apps to a limited extent.
+
+Currently, the following resources are provided:
+
+- pages
+- fragments
+- lib
+- static
+- bin
+
 
 # Limitations
 
