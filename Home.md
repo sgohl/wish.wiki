@@ -1,5 +1,5 @@
 
-# Setup new App
+# Create new App
 
 1. Scaffold minimal/bare app skeleton
 ```sh
