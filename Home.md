@@ -63,10 +63,8 @@ The only header that is set here is `set-cookie` within the `Session` function t
 ## Namespaces
 
 Of course, Bash does not provide namespaces by itself. There was a discussion about prefixing the app's functions with a name and some separator, but I like the simplicity of the current naming convention.
-However, nobody stops you from using a prefix in your app in case you might plan to have duplicate names that already exist.
+However, nobody stops you from using a prefix in your app so you may never collide with the main app or another app or plug.
 
 
 
-# TLDR; How it works
 
-...
