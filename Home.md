@@ -23,7 +23,6 @@ services:
       - ./app:/www/app
     ports:
       - "80:80"
-      - "5000:5000"
     environment:
       APPNAME: "*APPNAME"
     #env_file:
