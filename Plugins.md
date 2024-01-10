@@ -1,6 +1,7 @@
 The `plug` folder in your app provides a way to outsource sub-apps to a limited extent.
 
-wishplugs have almost the same structure as the main app, besides some exceptions
+wishplugs have almost the same structure as the main app, besides some exceptions.
+
 The following resources are supported:
 
 - pages
