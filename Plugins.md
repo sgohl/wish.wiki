@@ -1,33 +1,25 @@
 The `plug` folder in your app provides a way to outsource sub-apps to a limited extent.
 
-Currently, the following resources are handled:
+wishplugs have almost the same structure as the main app, besides some exceptions
+The following resources are supported:
 
 - pages
 - fragments
 - lib
 - static
 - bin
+- api.sh
 
 For views, there was an ambiguity problem I couldn't solve so I decided to not support views directly, but if you really want to use a plug view, you could either create a main view and use the `Render` function to yield the plug view or directly use the routes (`app/index.sh`) to `Render` the file.
 
-wishplugs have almost the same structure as the main app, besides some exceptions
 
-supported:
-
-- pages
-- fragments
-- lib
-
-*not* supported:
-
-- views
-
+# External Plugs vs Bundled Plugs
 
 If you choose to bundle plugs with your application, consider the following:
 
-- you want all external plugs locally for development
-- but if your prod app will be built using a pipeline and your plugs are installed via Dockerfile, this will fail because the folder already exists from your local development
-- you can install external wish plugs via `app/docker-entrypoint.sh` for local dev like this, for example
+- you want all external plugs also locally for development
+- but if your prod app will be built using a pipeline and your plugs are installed via Dockerfile, this will fail because the folder already exists from your local development, since it got git-pushed (more below)
+- you can install external wish plugs via `app/docker-entrypoint.sh` for local dev like this, for example:
 
 ```
 if [[ ! $APPENV == 'prod' ]]
@@ -48,4 +40,4 @@ and then add this plug into `.gitignore`
 admin/
 ```
 
-That way, it does not cuase collisions with a build pipeline.
+That way, it does not cause collisions with a build pipeline (mentioned problem above).
