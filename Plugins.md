@@ -42,3 +42,27 @@ admin/
 ```
 
 That way, it does not cause collisions with a build pipeline (mentioned problem above).
+
+
+# wish-cli
+
+The cli program `wish` (https://github.com/sgohl/wish/blob/main/docker-dist/bin/wish)
+available inside the container image currently only mimics the most simple function of a package manager: it installs a plugin.
+
+Usage
+```
+wish plug NAME GIT-REPO
+```
+
+This will `git clone` the repository as `/www/app/plug/NAME`
+
+### FORCE
+
+if run with `FORCE=true`, the destination folder will be removed completely before `git clone`
+
+example:
+```
+FORCE=true wish plug admin https://github.com/sgohl/wish-admin.git
+```
+
+This can be used alternatively to the mentioned solution using a `.gitignore` file preventing collisions in a build pipeline
