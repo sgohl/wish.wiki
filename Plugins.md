@@ -86,7 +86,7 @@ To clone a specific branch (different than default branch), preset following env
 
 You can also set custom git options by pre-setting the following env var, for example to shallow clone:
 ```
-GITOPTS="--depth 1 --single-branch" BRANCH="main" wish plug your-awesome-plug https://github.com/yourname/your-awesome-plug
+GITOPTS="--depth 1" BRANCH="main" wish plug your-awesome-plug https://github.com/yourname/your-awesome-plug
 ```
 
 To delete the `.git` dir after clone, pre-set the env variable (with any content) for example
