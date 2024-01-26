@@ -99,5 +99,5 @@ It will execute `rm -rf` after `git clone` - estimate risk yourself.
 The more sophisticated way would be to use
 ```
 GITOPTS="--separate-git-dir=$(mktemp -u)"
-
+```
 and have `/tmp` mounted as tmpfs at clone-time (i.e. in your build pipeline) or manually delete this path afterwards. For this, do not set `GITRM`
