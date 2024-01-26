@@ -44,6 +44,15 @@ admin/
 That way, it does not cause collisions with a build pipeline (mentioned problem above).
 
 
+## static
+
+You can load plug stylesheets on the top of your page(s) like this
+
+```
+<link href="/plug/your-awesome-plug/static/css/custom.css" rel="stylesheet" property="stylesheet" />
+```
+
+
 # wish-cli
 
 The cli program `wish` (https://github.com/sgohl/wish/blob/main/docker-dist/bin/wish)
