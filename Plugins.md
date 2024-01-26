@@ -88,3 +88,9 @@ You can also set custom git options by pre-setting the following env var, for ex
 ```
 GITOPTS="--depth 1 --single-branch" BRANCH="main" wish plug your-awesome-plug https://github.com/yourname/your-awesome-plug
 ```
+
+To delete the `.git` dir after clone, pre-set the env variable (with any content) for example
+
+```
+GITRM=true
+```
