@@ -46,10 +46,16 @@ That way, it does not cause collisions with a build pipeline (mentioned problem 
 
 ## static
 
-You can load plug stylesheets on the top of your page(s) like this
+You can load plug stylesheets on the `<body>` of your page(s) like this
 
 ```
 <link href="/plug/your-awesome-plug/static/css/custom.css" rel="stylesheet" property="stylesheet" />
+```
+
+and javascript like this
+
+```
+<script src="/plug/your-awesome-plug/static/js/custom.js"></script>
 ```
 
 
