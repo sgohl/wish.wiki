@@ -81,3 +81,10 @@ FORCE=true wish plug admin https://github.com/sgohl/wish-admin.git
 ```
 
 This can be used alternatively to the mentioned solution using a `.gitignore` file preventing collisions in a build pipeline
+
+To clone a specific branch, preset following env var: `BRANCH=main`
+
+You can also set custom git options by pre-setting the following env var, for example to shallow clone:
+```
+GITOPTS="--depth 1 --single-branch" BRANCH="main" wish plug your-awesome-plug https://github.com/yourname/your-awesome-plug
+```
