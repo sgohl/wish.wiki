@@ -23,6 +23,9 @@ base64 -w0 id_rsa
 3. decrypt base64 via `app/docker-entrypoint.sh`  (also works in plug folder)
 
 ```
-echo ${SSH_IDRSA} | base64 -d > ${SSH_IDFILE}
-chmod 600 ${SSH_IDFILE}
+if [[ ${SSH_IDRSA} ]] && [[ ${SSH_IDFILE} ]]
+then
+    echo ${SSH_IDRSA} | base64 -d > ${SSH_IDFILE}
+    chmod 600 ${SSH_IDFILE}
+fi
 ```
