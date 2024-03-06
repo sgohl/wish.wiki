@@ -13,4 +13,4 @@ for example:
 - `/www/app/plug/your-plug1/crontab2`
 - `/www/app/plug/your-plug2/cron.txt`
 
-All crontab files will be `xargs cat | crontab -` and run as root.
+All crontab files will be `xargs cat | crontab -` at container start (entrypoint.sh) and run as root.
