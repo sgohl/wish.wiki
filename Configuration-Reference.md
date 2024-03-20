@@ -14,3 +14,10 @@ for example:
 - `/www/app/plug/your-plug2/cron.txt`
 
 All crontab files will be `xargs cat | crontab -` at container start (entrypoint.sh) and run as root.
+
+Example: Run a wish command every 10 minutes
+```
+*/10 * * * * wish run Examplefunction some arguments
+```
+
+Note: Make sure your cron files end with an empty line !
